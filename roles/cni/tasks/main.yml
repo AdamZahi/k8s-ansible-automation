@@ -1,0 +1,4 @@
+- name: Install Calico
+  environment:
+    KUBECONFIG: /home/{{ ansible_user }}/.kube/config
+  command: kubectl apply -f {{ cni_manifest }}

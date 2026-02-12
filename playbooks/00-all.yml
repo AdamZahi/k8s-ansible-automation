@@ -1,0 +1,7 @@
+- name: Base Kubernetes setup
+  hosts: all
+  become: true
+  roles:
+    - prereqs
+    - containerd
+    - k8s_packages

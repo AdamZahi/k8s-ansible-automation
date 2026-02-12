@@ -1,0 +1,6 @@
+- name: Control plane
+  hosts: master
+  become: true
+  roles:
+    - control_plane
+    - cni
